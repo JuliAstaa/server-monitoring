@@ -1,0 +1,50 @@
+{
+  "db_name": "PostgreSQL",
+  "query": "SELECT data, token_secret_ciphertext, token_secret_nonce FROM settings WHERE id = 1",
+  "describe": {
+    "columns": [
+      {
+        "ordinal": 0,
+        "name": "data",
+        "type_info": "Jsonb",
+        "origin": {
+          "Table": {
+            "table": "settings",
+            "name": "data"
+          }
+        }
+      },
+      {
+        "ordinal": 1,
+        "name": "token_secret_ciphertext",
+        "type_info": "Bytea",
+        "origin": {
+          "Table": {
+            "table": "settings",
+            "name": "token_secret_ciphertext"
+          }
+        }
+      },
+      {
+        "ordinal": 2,
+        "name": "token_secret_nonce",
+        "type_info": "Bytea",
+        "origin": {
+          "Table": {
+            "table": "settings",
+            "name": "token_secret_nonce"
+          }
+        }
+      }
+    ],
+    "parameters": {
+      "Left": []
+    },
+    "nullable": [
+      false,
+      true,
+      true
+    ]
+  },
+  "hash": "b2ae73b932996f6ed7ed739630c9442c7978bb121065d1d7d5f852c32482e5e9"
+}

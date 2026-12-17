@@ -1,0 +1,47 @@
+[
+  {
+    "id": "root@pam",
+    "name": "Root",
+    "email": "root@calm-lab.local",
+    "realm": "pam",
+    "role": "Administrator",
+    "enabled": true,
+    "lastLogin": "2026-12-13T09:03:03.826Z"
+  },
+  {
+    "id": "wira@pve",
+    "name": "Made Wira",
+    "email": "wira@calm-lab.local",
+    "realm": "pve",
+    "role": "Administrator",
+    "enabled": true,
+    "lastLogin": "2026-12-13T13:20:03.826Z"
+  },
+  {
+    "id": "dewi@pve",
+    "name": "Dewi Lestari",
+    "email": "dewi@calm-lab.local",
+    "realm": "pve",
+    "role": "Operator",
+    "enabled": true,
+    "lastLogin": "2026-12-13T11:03:03.826Z"
+  },
+  {
+    "id": "ops-bot@pve",
+    "name": "Ops automation",
+    "email": "ops-bot@calm-lab.local",
+    "realm": "pve",
+    "role": "Operator",
+    "enabled": true,
+    "lastLogin": "2026-12-13T13:06:03.826Z"
+  },
+  {
+    "id": "intern@pve",
+    "name": "Guest intern",
+    "email": "intern@calm-lab.local",
+    "realm": "pve",
+    "role": "Viewer",
+    "enabled": false,
+    "lastLogin": "2026-11-22T13:23:03.826Z"
+  }
+]

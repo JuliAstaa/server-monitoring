@@ -1,0 +1,10 @@
+# HTTPS in front of Calm Infrastructure. With this, set in /etc/calm/calm.env:
+#   BIND_ADDR=127.0.0.1:8080   (only Caddy reaches the backend)
+#   TRUST_PROXY=true           (client IPs for sign-in rate limits come from Caddy)
+# `tls internal` issues a certificate from Caddy's own CA (trust it once on your devices);
+# use a public name instead of calm.lan to get a Let's Encrypt certificate.
+calm.lan {
+	tls internal
+	encode zstd gzip
+	reverse_proxy 127.0.0.1:8080
+}

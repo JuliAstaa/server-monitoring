@@ -1,0 +1,6 @@
+{"data":[
+ {"id":"cluster","type":"cluster","name":"calm-lab","nodes":4,"quorate":1,"version":12},
+ {"id":"node/pve-01","type":"node","name":"pve-01","ip":"10.10.0.11","local":1,"nodeid":1,"online":1,"level":""},
+ {"id":"node/pve-02","type":"node","name":"pve-02","ip":"10.10.0.12","local":0,"nodeid":2,"online":1,"level":""},
+ {"id":"node/pve-04","type":"node","name":"pve-04","ip":"10.10.0.14","local":0,"nodeid":4,"online":0,"level":""}
+]}

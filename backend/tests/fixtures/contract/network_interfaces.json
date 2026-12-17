@@ -1,0 +1,234 @@
+[
+  {
+    "id": "pve-01:eno1",
+    "node": "pve-01",
+    "name": "eno1",
+    "type": "eth",
+    "status": "up",
+    "mtu": 1500,
+    "speedMbps": 10000,
+    "rxRate": 44123065.82816566,
+    "txRate": 29510890.193631146
+  },
+  {
+    "id": "pve-01:eno2",
+    "node": "pve-01",
+    "name": "eno2",
+    "type": "eth",
+    "status": "up",
+    "mtu": 9000,
+    "speedMbps": 25000,
+    "rxRate": 67310209.23791063,
+    "txRate": 45118030.645676956
+  },
+  {
+    "id": "pve-01:vmbr0",
+    "node": "pve-01",
+    "name": "vmbr0",
+    "type": "bridge",
+    "status": "up",
+    "cidr": "10.10.0.11/24",
+    "gateway": "10.10.0.1",
+    "ports": [
+      "eno1"
+    ],
+    "vlanAware": true,
+    "mtu": 1500,
+    "rxRate": 33395718.345135637,
+    "txRate": 16313331.75777145,
+    "comment": "LAN / guest traffic"
+  },
+  {
+    "id": "pve-01:vmbr1",
+    "node": "pve-01",
+    "name": "vmbr1",
+    "type": "bridge",
+    "status": "up",
+    "cidr": "10.20.0.11/24",
+    "ports": [
+      "eno2"
+    ],
+    "vlanAware": false,
+    "mtu": 9000,
+    "rxRate": 69343887.36980341,
+    "txRate": 46149163.80895294,
+    "comment": "Storage / Ceph"
+  },
+  {
+    "id": "pve-01:vmbr0.30",
+    "node": "pve-01",
+    "name": "vmbr0.30",
+    "type": "vlan",
+    "status": "up",
+    "cidr": "10.30.0.11/24",
+    "mtu": 1500,
+    "rxRate": 935390.8907181865,
+    "txRate": 753464.8829527065,
+    "comment": "IoT VLAN"
+  },
+  {
+    "id": "pve-02:eno1",
+    "node": "pve-02",
+    "name": "eno1",
+    "type": "eth",
+    "status": "up",
+    "mtu": 1500,
+    "speedMbps": 10000,
+    "rxRate": 34551299.1749299,
+    "txRate": 15424018.651281305
+  },
+  {
+    "id": "pve-02:eno2",
+    "node": "pve-02",
+    "name": "eno2",
+    "type": "eth",
+    "status": "up",
+    "mtu": 9000,
+    "speedMbps": 25000,
+    "rxRate": 59249897.344184764,
+    "txRate": 45376364.48587492
+  },
+  {
+    "id": "pve-02:vmbr0",
+    "node": "pve-02",
+    "name": "vmbr0",
+    "type": "bridge",
+    "status": "up",
+    "cidr": "10.10.0.12/24",
+    "gateway": "10.10.0.1",
+    "ports": [
+      "eno1"
+    ],
+    "vlanAware": true,
+    "mtu": 1500,
+    "rxRate": 28078980.16443383,
+    "txRate": 16044059.251287263,
+    "comment": "LAN / guest traffic"
+  },
+  {
+    "id": "pve-02:vmbr1",
+    "node": "pve-02",
+    "name": "vmbr1",
+    "type": "bridge",
+    "status": "up",
+    "cidr": "10.20.0.12/24",
+    "ports": [
+      "eno2"
+    ],
+    "vlanAware": false,
+    "mtu": 9000,
+    "rxRate": 40239881.82685822,
+    "txRate": 46619910.18017454,
+    "comment": "Storage / Ceph"
+  },
+  {
+    "id": "pve-03:eno1",
+    "node": "pve-03",
+    "name": "eno1",
+    "type": "eth",
+    "status": "up",
+    "mtu": 1500,
+    "speedMbps": 10000,
+    "rxRate": 29078690.410322364,
+    "txRate": 19616009.284900606
+  },
+  {
+    "id": "pve-03:eno2",
+    "node": "pve-03",
+    "name": "eno2",
+    "type": "eth",
+    "status": "up",
+    "mtu": 9000,
+    "speedMbps": 25000,
+    "rxRate": 76253905.87787493,
+    "txRate": 59255558.27085947
+  },
+  {
+    "id": "pve-03:vmbr0",
+    "node": "pve-03",
+    "name": "vmbr0",
+    "type": "bridge",
+    "status": "up",
+    "cidr": "10.10.0.13/24",
+    "gateway": "10.10.0.1",
+    "ports": [
+      "eno1"
+    ],
+    "vlanAware": true,
+    "mtu": 1500,
+    "rxRate": 24490166.71228231,
+    "txRate": 12912017.9220568,
+    "comment": "LAN / guest traffic"
+  },
+  {
+    "id": "pve-03:vmbr1",
+    "node": "pve-03",
+    "name": "vmbr1",
+    "type": "bridge",
+    "status": "up",
+    "cidr": "10.20.0.13/24",
+    "ports": [
+      "eno2"
+    ],
+    "vlanAware": false,
+    "mtu": 9000,
+    "rxRate": 65713900.424108244,
+    "txRate": 82488984.15395623,
+    "comment": "Storage / Ceph"
+  },
+  {
+    "id": "pve-04:eno1",
+    "node": "pve-04",
+    "name": "eno1",
+    "type": "eth",
+    "status": "down",
+    "mtu": 1500,
+    "speedMbps": 10000,
+    "rxRate": 0,
+    "txRate": 0
+  },
+  {
+    "id": "pve-04:eno2",
+    "node": "pve-04",
+    "name": "eno2",
+    "type": "eth",
+    "status": "down",
+    "mtu": 9000,
+    "speedMbps": 25000,
+    "rxRate": 0,
+    "txRate": 0
+  },
+  {
+    "id": "pve-04:vmbr0",
+    "node": "pve-04",
+    "name": "vmbr0",
+    "type": "bridge",
+    "status": "down",
+    "cidr": "10.10.0.14/24",
+    "gateway": "10.10.0.1",
+    "ports": [
+      "eno1"
+    ],
+    "vlanAware": true,
+    "mtu": 1500,
+    "rxRate": 0,
+    "txRate": 0,
+    "comment": "LAN / guest traffic"
+  },
+  {
+    "id": "pve-04:vmbr1",
+    "node": "pve-04",
+    "name": "vmbr1",
+    "type": "bridge",
+    "status": "down",
+    "cidr": "10.20.0.14/24",
+    "ports": [
+      "eno2"
+    ],
+    "vlanAware": false,
+    "mtu": 9000,
+    "rxRate": 0,
+    "txRate": 0,
+    "comment": "Storage / Ceph"
+  }
+]

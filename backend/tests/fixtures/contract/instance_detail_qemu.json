@@ -1,0 +1,63 @@
+{
+  "vmid": 100,
+  "name": "opnsense-fw",
+  "type": "qemu",
+  "node": "pve-01",
+  "status": "running",
+  "tags": [
+    "network",
+    "critical"
+  ],
+  "os": "FreeBSD 14 (OPNsense)",
+  "ip": "10.10.0.50",
+  "hasMetrics": true,
+  "createdAt": "2026-06-22T13:23:03.826Z",
+  "config": {
+    "cores": 2,
+    "sockets": 1,
+    "memoryMb": 4096,
+    "cpuType": "x86-64-v2-AES",
+    "bios": "seabios",
+    "machine": "q35",
+    "scsiController": "virtio-scsi-single",
+    "osType": "l26",
+    "onBoot": true,
+    "protection": true,
+    "agent": true
+  },
+  "networks": [
+    {
+      "id": "net0",
+      "model": "virtio",
+      "bridge": "vmbr0",
+      "mac": "BC:24:11:CC:B6:17",
+      "ip": "10.10.0.50/24",
+      "firewall": true
+    }
+  ],
+  "disks": [
+    {
+      "id": "scsi0",
+      "storage": "local-lvm",
+      "size": 34359738368,
+      "format": "raw",
+      "cache": "none",
+      "ssd": true
+    }
+  ],
+  "cpu": {
+    "usage": 0.10788214521948247,
+    "cores": 2
+  },
+  "memory": {
+    "used": 1918778967.0676,
+    "total": 4294967296
+  },
+  "disk": {
+    "used": 17440154300.800003,
+    "total": 34359738368
+  },
+  "netIn": 4175915.3494866327,
+  "netOut": 1890391.006002537,
+  "uptime": 1131744
+}

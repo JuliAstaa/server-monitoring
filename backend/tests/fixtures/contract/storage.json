@@ -1,0 +1,145 @@
+[
+  {
+    "id": "local",
+    "node": "pve-01",
+    "type": "dir",
+    "content": [
+      "iso",
+      "vztmpl",
+      "backup"
+    ],
+    "shared": false,
+    "total": 100931731456,
+    "used": 40802189312,
+    "available": 60129542144,
+    "status": "available"
+  },
+  {
+    "id": "local-lvm",
+    "node": "pve-01",
+    "type": "lvmthin",
+    "content": [
+      "images",
+      "rootdir"
+    ],
+    "shared": false,
+    "total": 912680550400,
+    "used": 657129996288,
+    "available": 255550554112,
+    "status": "available"
+  },
+  {
+    "id": "local",
+    "node": "pve-02",
+    "type": "dir",
+    "content": [
+      "iso",
+      "vztmpl",
+      "backup"
+    ],
+    "shared": false,
+    "total": 100931731456,
+    "used": 47244640256,
+    "available": 53687091200,
+    "status": "available"
+  },
+  {
+    "id": "local-zfs",
+    "node": "pve-02",
+    "type": "zfspool",
+    "content": [
+      "images",
+      "rootdir"
+    ],
+    "shared": false,
+    "total": 1979120929996.8,
+    "used": 1891159999774.72,
+    "available": 87960930222.08,
+    "status": "available"
+  },
+  {
+    "id": "local",
+    "node": "pve-03",
+    "type": "dir",
+    "content": [
+      "iso",
+      "vztmpl",
+      "backup"
+    ],
+    "shared": false,
+    "total": 100931731456,
+    "used": 33285996544,
+    "available": 67645734912,
+    "status": "available"
+  },
+  {
+    "id": "local-lvm",
+    "node": "pve-03",
+    "type": "lvmthin",
+    "content": [
+      "images",
+      "rootdir"
+    ],
+    "shared": false,
+    "total": 483183820800,
+    "used": 419833053184,
+    "available": 63350767616,
+    "status": "available"
+  },
+  {
+    "id": "local",
+    "node": "pve-04",
+    "type": "dir",
+    "content": [
+      "iso",
+      "vztmpl",
+      "backup"
+    ],
+    "shared": false,
+    "total": 100931731456,
+    "used": 12884901888,
+    "available": 88046829568,
+    "status": "unavailable"
+  },
+  {
+    "id": "ceph-rbd",
+    "node": "*",
+    "type": "rbd",
+    "content": [
+      "images",
+      "rootdir"
+    ],
+    "shared": true,
+    "total": 6597069766656,
+    "used": 3408486046105.6,
+    "available": 3188583720550.4,
+    "status": "available"
+  },
+  {
+    "id": "nas-backup",
+    "node": "*",
+    "type": "nfs",
+    "content": [
+      "backup",
+      "iso"
+    ],
+    "shared": true,
+    "total": 8796093022208,
+    "used": 5717460464435.2,
+    "available": 3078632557772.8,
+    "status": "available"
+  },
+  {
+    "id": "pbs-main",
+    "node": "*",
+    "type": "pbs",
+    "content": [
+      "backup"
+    ],
+    "shared": true,
+    "total": 4398046511104,
+    "used": 3188583720550.4,
+    "available": 1209462790553.6,
+    "status": "available"
+  }
+]

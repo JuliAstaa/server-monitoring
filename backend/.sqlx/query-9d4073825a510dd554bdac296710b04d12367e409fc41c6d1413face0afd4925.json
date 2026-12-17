@@ -1,0 +1,29 @@
+{
+  "db_name": "PostgreSQL",
+  "query": "INSERT INTO users (id, username, display_name, email, realm, role, password_hash)\n               VALUES ($1, $2, $3, $4, $5, $6, $7)\n               ON CONFLICT (username) DO UPDATE SET display_name = EXCLUDED.display_name,\n                   email = EXCLUDED.email, role = EXCLUDED.role, password_hash = EXCLUDED.password_hash,\n                   enabled = TRUE\n               RETURNING (xmax = 0) AS \"created!\"",
+  "describe": {
+    "columns": [
+      {
+        "ordinal": 0,
+        "name": "created!",
+        "type_info": "Bool",
+        "origin": "Expression"
+      }
+    ],
+    "parameters": {
+      "Left": [
+        "Uuid",
+        "Text",
+        "Text",
+        "Text",
+        "Text",
+        "Text",
+        "Text"
+      ]
+    },
+    "nullable": [
+      null
+    ]
+  },
+  "hash": "9d4073825a510dd554bdac296710b04d12367e409fc41c6d1413face0afd4925"
+}

@@ -1,0 +1,16 @@
+{
+  "db_name": "PostgreSQL",
+  "query": "INSERT INTO settings (id, data, token_secret_ciphertext, token_secret_nonce) VALUES (1, $1, $2, $3)\n                     ON CONFLICT (id) DO UPDATE SET data = EXCLUDED.data,\n                         token_secret_ciphertext = EXCLUDED.token_secret_ciphertext,\n                         token_secret_nonce = EXCLUDED.token_secret_nonce, updated_at = now()",
+  "describe": {
+    "columns": [],
+    "parameters": {
+      "Left": [
+        "Jsonb",
+        "Bytea",
+        "Bytea"
+      ]
+    },
+    "nullable": []
+  },
+  "hash": "28df3bcfc49761780a1c953a5cbedccaec31b2591b5ea13f12000b043c97c29a"
+}

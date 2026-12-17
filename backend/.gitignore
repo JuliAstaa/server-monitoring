@@ -1,0 +1,5 @@
+/target
+# Local configuration holds credentials: never commit it.
+.env
+.env.*
+!.env.example

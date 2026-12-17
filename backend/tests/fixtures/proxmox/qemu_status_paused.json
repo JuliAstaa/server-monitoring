@@ -1,0 +1,1 @@
+{"data":{"status":"running","qmpstatus":"paused","vmid":105,"name":"postgres-primary","agent":1,"cpus":4,"maxmem":17179869184,"uptime":4207000,"running-machine":"pc-q35-8.1+pve0","running-qemu":"9.0.2"}}

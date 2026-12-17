@@ -1,0 +1,52 @@
+{
+  "db_name": "PostgreSQL",
+  "query": "SELECT vms, lxc, running FROM summary_samples WHERE hour = $1",
+  "describe": {
+    "columns": [
+      {
+        "ordinal": 0,
+        "name": "vms",
+        "type_info": "Int4",
+        "origin": {
+          "Table": {
+            "table": "summary_samples",
+            "name": "vms"
+          }
+        }
+      },
+      {
+        "ordinal": 1,
+        "name": "lxc",
+        "type_info": "Int4",
+        "origin": {
+          "Table": {
+            "table": "summary_samples",
+            "name": "lxc"
+          }
+        }
+      },
+      {
+        "ordinal": 2,
+        "name": "running",
+        "type_info": "Int4",
+        "origin": {
+          "Table": {
+            "table": "summary_samples",
+            "name": "running"
+          }
+        }
+      }
+    ],
+    "parameters": {
+      "Left": [
+        "Timestamptz"
+      ]
+    },
+    "nullable": [
+      false,
+      false,
+      false
+    ]
+  },
+  "hash": "8b684ab2f2f1b30e2ca1ea686f12831458adbaf25936eefaaf2ed9866afc2828"
+}

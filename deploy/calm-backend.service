@@ -1,0 +1,51 @@
+# Calm Infrastructure as a plain systemd service (no containers).
+# Install: see deploy/README.md. Configuration lives in /etc/calm/calm.env (mode 0600).
+[Unit]
+Description=Calm Infrastructure (API + dashboard)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=calm
+Group=calm
+Environment=APP_ENV=production
+Environment=STATIC_DIR=/opt/calm/web
+# Read after the lines above, so values here win.
+EnvironmentFile=/etc/calm/calm.env
+ExecStart=/opt/calm/bin/calm-backend
+Restart=on-failure
+RestartSec=5
+# The server finishes in-flight requests and stops background work on SIGTERM.
+TimeoutStopSec=15
+
+# Sandboxing: the service only needs the network and to read its own files.
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectKernelLogs=yes
+ProtectControlGroups=yes
+ProtectClock=yes
+ProtectHostname=yes
+ProtectProc=invisible
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+RestrictNamespaces=yes
+RestrictRealtime=yes
+RestrictSUIDSGID=yes
+LockPersonality=yes
+MemoryDenyWriteExecute=yes
+SystemCallArchitectures=native
+SystemCallFilter=@system-service
+SystemCallFilter=~@privileged
+# A filtered call fails with EPERM (logged) instead of killing the process.
+SystemCallErrorNumber=EPERM
+CapabilityBoundingSet=
+AmbientCapabilities=
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target

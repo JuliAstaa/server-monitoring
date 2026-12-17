@@ -1,0 +1,5 @@
+{"data":{"result":[
+ {"name":"lo","hardware-address":"00:00:00:00:00:00","ip-addresses":[{"ip-address":"127.0.0.1","ip-address-type":"ipv4","prefix":8},{"ip-address":"::1","ip-address-type":"ipv6","prefix":128}]},
+ {"name":"docker0","hardware-address":"02:42:00:00:00:01","ip-addresses":[{"ip-address":"172.17.0.1","ip-address-type":"ipv4","prefix":16}]},
+ {"name":"ens18","hardware-address":"bc:24:11:5a:10:01","ip-addresses":[{"ip-address":"fe80::be24:11ff:fe5a:1001","ip-address-type":"ipv6","prefix":64},{"ip-address":"10.10.0.55","ip-address-type":"ipv4","prefix":24}],"statistics":{"rx-bytes":1}}
+]}}

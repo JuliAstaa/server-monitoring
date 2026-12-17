@@ -1,0 +1,764 @@
+[
+  {
+    "vmid": 100,
+    "name": "opnsense-fw",
+    "type": "qemu",
+    "node": "pve-01",
+    "status": "running",
+    "tags": [
+      "network",
+      "critical"
+    ],
+    "os": "FreeBSD 14 (OPNsense)",
+    "ip": "10.10.0.50",
+    "cpu": {
+      "usage": 0.10788214521948247,
+      "cores": 2
+    },
+    "memory": {
+      "used": 1918778967.0676,
+      "total": 4294967296
+    },
+    "disk": {
+      "used": 17440154300.800003,
+      "total": 34359738368
+    },
+    "netIn": 4175915.3494866327,
+    "netOut": 1890391.006002537,
+    "uptime": 1131744
+  },
+  {
+    "vmid": 101,
+    "name": "k8s-cp-01",
+    "type": "qemu",
+    "node": "pve-01",
+    "status": "running",
+    "tags": [
+      "k8s"
+    ],
+    "os": "Ubuntu 24.04 LTS",
+    "ip": "10.10.0.51",
+    "cpu": {
+      "usage": 0.2582426023273729,
+      "cores": 4
+    },
+    "memory": {
+      "used": 5194429010.096,
+      "total": 8589934592
+    },
+    "disk": {
+      "used": 25462564230.4,
+      "total": 68719476736
+    },
+    "netIn": 850473.8815255329,
+    "netOut": 268177.21906630055,
+    "uptime": 2
+  },
+  {
+    "vmid": 102,
+    "name": "k8s-worker-01",
+    "type": "qemu",
+    "node": "pve-01",
+    "status": "running",
+    "tags": [
+      "k8s"
+    ],
+    "os": "Ubuntu 24.04 LTS",
+    "ip": "10.10.0.52",
+    "cpu": {
+      "usage": 0.39211441230028865,
+      "cores": 8
+    },
+    "memory": {
+      "used": 12178463369.011198,
+      "total": 17179869184
+    },
+    "disk": {
+      "used": 53830544896,
+      "total": 137438953472
+    },
+    "netIn": 533916.9060560989,
+    "netOut": 221986.72967152292,
+    "uptime": 1778981
+  },
+  {
+    "vmid": 103,
+    "name": "k8s-worker-02",
+    "type": "qemu",
+    "node": "pve-02",
+    "status": "running",
+    "tags": [
+      "k8s"
+    ],
+    "os": "Ubuntu 24.04 LTS",
+    "ip": "10.10.0.53",
+    "cpu": {
+      "usage": 0.5051120936125517,
+      "cores": 8
+    },
+    "memory": {
+      "used": 13521404264.882402,
+      "total": 17179869184
+    },
+    "disk": {
+      "used": 46300848230.4,
+      "total": 137438953472
+    },
+    "netIn": 689142.4118614703,
+    "netOut": 234139.56492311254,
+    "uptime": 141570
+  },
+  {
+    "vmid": 104,
+    "name": "k8s-worker-03",
+    "type": "qemu",
+    "node": "pve-03",
+    "status": "running",
+    "tags": [
+      "k8s"
+    ],
+    "os": "Ubuntu 24.04 LTS",
+    "ip": "10.10.0.54",
+    "cpu": {
+      "usage": 0.43555524389259515,
+      "cores": 8
+    },
+    "memory": {
+      "used": 10013423995.4464,
+      "total": 17179869184
+    },
+    "disk": {
+      "used": 55632820825.600006,
+      "total": 137438953472
+    },
+    "netIn": 750509.5973844365,
+    "netOut": 213163.0031468644,
+    "uptime": 3606999
+  },
+  {
+    "vmid": 105,
+    "name": "postgres-primary",
+    "type": "qemu",
+    "node": "pve-02",
+    "status": "running",
+    "tags": [
+      "database",
+      "critical"
+    ],
+    "os": "Debian 12",
+    "ip": "10.10.0.55",
+    "cpu": {
+      "usage": 0.4577744491654448,
+      "cores": 4
+    },
+    "memory": {
+      "used": 14510630556.2864,
+      "total": 17179869184
+    },
+    "disk": {
+      "used": 195163313930.24,
+      "total": 274877906944
+    },
+    "netIn": 7533571.078552944,
+    "netOut": 7331888.217055119,
+    "uptime": 4209968
+  },
+  {
+    "vmid": 106,
+    "name": "postgres-replica",
+    "type": "qemu",
+    "node": "pve-03",
+    "status": "running",
+    "tags": [
+      "database"
+    ],
+    "os": "Debian 12",
+    "ip": "10.10.0.56",
+    "cpu": {
+      "usage": 0.1595554183423519,
+      "cores": 4
+    },
+    "memory": {
+      "used": 12638965877.911999,
+      "total": 17179869184
+    },
+    "disk": {
+      "used": 189665755791.36,
+      "total": 274877906944
+    },
+    "netIn": 10387089.090634134,
+    "netOut": 4437601.82441319,
+    "uptime": 2866171
+  },
+  {
+    "vmid": 107,
+    "name": "gitlab",
+    "type": "qemu",
+    "node": "pve-01",
+    "status": "running",
+    "tags": [
+      "devtools"
+    ],
+    "os": "Ubuntu 22.04 LTS",
+    "ip": "10.10.0.57",
+    "cpu": {
+      "usage": 0.2641487593261991,
+      "cores": 6
+    },
+    "memory": {
+      "used": 10018187993.5446,
+      "total": 12884901888
+    },
+    "disk": {
+      "used": 124554051583.99998,
+      "total": 214748364800
+    },
+    "netIn": 706649.3067260592,
+    "netOut": 343712.75361559185,
+    "uptime": 2234204
+  },
+  {
+    "vmid": 108,
+    "name": "win-ad-01",
+    "type": "qemu",
+    "node": "pve-02",
+    "status": "running",
+    "tags": [
+      "windows",
+      "identity"
+    ],
+    "os": "Windows Server 2022",
+    "ip": "10.10.0.58",
+    "cpu": {
+      "usage": 0.0968109501467552,
+      "cores": 4
+    },
+    "memory": {
+      "used": 4587321318.734,
+      "total": 8589934592
+    },
+    "disk": {
+      "used": 24414193872.000004,
+      "total": 85899345920
+    },
+    "netIn": 827107.0848641914,
+    "netOut": 306147.0928182453,
+    "uptime": 4047335
+  },
+  {
+    "vmid": 109,
+    "name": "win11-lab",
+    "type": "qemu",
+    "node": "pve-03",
+    "status": "stopped",
+    "tags": [
+      "windows",
+      "lab"
+    ],
+    "os": "Windows 11 Pro",
+    "ip": "10.10.0.59",
+    "cpu": {
+      "usage": 0,
+      "cores": 4
+    },
+    "memory": {
+      "used": 0,
+      "total": 8589934592
+    },
+    "disk": {
+      "used": 47244640256,
+      "total": 107374182400
+    },
+    "netIn": 0,
+    "netOut": 0,
+    "uptime": 0
+  },
+  {
+    "vmid": 110,
+    "name": "ubuntu-dev",
+    "type": "qemu",
+    "node": "pve-01",
+    "status": "running",
+    "tags": [
+      "devtools"
+    ],
+    "os": "Ubuntu 24.04 LTS",
+    "ip": "10.10.0.60",
+    "cpu": {
+      "usage": 0.12129733311594464,
+      "cores": 4
+    },
+    "memory": {
+      "used": 3630335969.7192,
+      "total": 8589934592
+    },
+    "disk": {
+      "used": 17702556760,
+      "total": 85899345920
+    },
+    "netIn": 322508.29908412584,
+    "netOut": 252422.5182180502,
+    "uptime": 2681673
+  },
+  {
+    "vmid": 111,
+    "name": "mail-gateway",
+    "type": "qemu",
+    "node": "pve-02",
+    "status": "stopped",
+    "tags": [
+      "mail"
+    ],
+    "os": "Debian 12",
+    "ip": "10.10.0.61",
+    "cpu": {
+      "usage": 0,
+      "cores": 2
+    },
+    "memory": {
+      "used": 0,
+      "total": 4294967296
+    },
+    "disk": {
+      "used": 13314398617.6,
+      "total": 42949672960
+    },
+    "netIn": 0,
+    "netOut": 0,
+    "uptime": 0
+  },
+  {
+    "vmid": 112,
+    "name": "backup-proxy",
+    "type": "qemu",
+    "node": "pve-04",
+    "status": "unknown",
+    "tags": [
+      "backup"
+    ],
+    "os": "Debian 12",
+    "ip": "10.10.0.62",
+    "cpu": {
+      "usage": 0,
+      "cores": 2
+    },
+    "memory": {
+      "used": 0,
+      "total": 4294967296
+    },
+    "disk": {
+      "used": 22333829939.2,
+      "total": 42949672960
+    },
+    "netIn": 0,
+    "netOut": 0,
+    "uptime": 0
+  },
+  {
+    "vmid": 113,
+    "name": "tpl-debian12",
+    "type": "qemu",
+    "node": "pve-03",
+    "status": "stopped",
+    "tags": [
+      "template"
+    ],
+    "os": "Debian 12",
+    "ip": "10.10.0.63",
+    "cpu": {
+      "usage": 0,
+      "cores": 2
+    },
+    "memory": {
+      "used": 0,
+      "total": 2147483648
+    },
+    "disk": {
+      "used": 2576980377.6,
+      "total": 21474836480
+    },
+    "netIn": 0,
+    "netOut": 0,
+    "uptime": 0
+  },
+  {
+    "vmid": 114,
+    "name": "truenas-scale",
+    "type": "qemu",
+    "node": "pve-02",
+    "status": "running",
+    "tags": [
+      "storage"
+    ],
+    "os": "TrueNAS SCALE 24.10",
+    "ip": "10.10.0.64",
+    "cpu": {
+      "usage": 0.13548777316929772,
+      "cores": 4
+    },
+    "memory": {
+      "used": 31164515441.136,
+      "total": 34359738368
+    },
+    "disk": {
+      "used": 18780898000,
+      "total": 34359738368
+    },
+    "netIn": 4472517.136180691,
+    "netOut": 6810354.056892134,
+    "uptime": 317290
+  },
+  {
+    "vmid": 200,
+    "name": "nginx-proxy",
+    "type": "lxc",
+    "node": "pve-01",
+    "status": "running",
+    "tags": [
+      "network"
+    ],
+    "os": "Debian 12",
+    "ip": "10.10.0.50",
+    "cpu": {
+      "usage": 0.04914179295999929,
+      "cores": 2
+    },
+    "memory": {
+      "used": 364212707.7633,
+      "total": 1073741824
+    },
+    "disk": {
+      "used": 3051567840,
+      "total": 8589934592
+    },
+    "netIn": 2075552.1160234322,
+    "netOut": 2977889.508401658,
+    "uptime": 1415581
+  },
+  {
+    "vmid": 201,
+    "name": "pihole",
+    "type": "lxc",
+    "node": "pve-03",
+    "status": "running",
+    "tags": [
+      "network",
+      "dns"
+    ],
+    "os": "Debian 12",
+    "ip": "10.10.0.51",
+    "cpu": {
+      "usage": 0.02705642023938708,
+      "cores": 1
+    },
+    "memory": {
+      "used": 214232614.19199997,
+      "total": 536870912
+    },
+    "disk": {
+      "used": 2433316448,
+      "total": 4294967296
+    },
+    "netIn": 4661923.644999221,
+    "netOut": 1101961.6590214595,
+    "uptime": 397889
+  },
+  {
+    "vmid": 202,
+    "name": "grafana",
+    "type": "lxc",
+    "node": "pve-01",
+    "status": "running",
+    "tags": [
+      "monitoring"
+    ],
+    "os": "Debian 12",
+    "ip": "10.10.0.52",
+    "cpu": {
+      "usage": 0.060303884791210294,
+      "cores": 2
+    },
+    "memory": {
+      "used": 776951844.2336,
+      "total": 2147483648
+    },
+    "disk": {
+      "used": 2331356754,
+      "total": 10737418240
+    },
+    "netIn": 553270.8667849259,
+    "netOut": 322000.2880935534,
+    "uptime": 2621987
+  },
+  {
+    "vmid": 203,
+    "name": "prometheus",
+    "type": "lxc",
+    "node": "pve-02",
+    "status": "running",
+    "tags": [
+      "monitoring"
+    ],
+    "os": "Debian 12",
+    "ip": "10.10.0.53",
+    "cpu": {
+      "usage": 0.20770794569863937,
+      "cores": 2
+    },
+    "memory": {
+      "used": 2897916710.1848,
+      "total": 4294967296
+    },
+    "disk": {
+      "used": 44560285696,
+      "total": 53687091200
+    },
+    "netIn": 342511.1346733512,
+    "netOut": 235279.49777769184,
+    "uptime": 1050959
+  },
+  {
+    "vmid": 204,
+    "name": "uptime-kuma",
+    "type": "lxc",
+    "node": "pve-03",
+    "status": "running",
+    "tags": [
+      "monitoring"
+    ],
+    "os": "Alpine 3.20",
+    "ip": "10.10.0.54",
+    "cpu": {
+      "usage": 0.04636974391993135,
+      "cores": 1
+    },
+    "memory": {
+      "used": 278655834.6104,
+      "total": 536870912
+    },
+    "disk": {
+      "used": 2169798901.2,
+      "total": 4294967296
+    },
+    "netIn": 404338.1861076016,
+    "netOut": 353687.2498670452,
+    "uptime": 3275872
+  },
+  {
+    "vmid": 205,
+    "name": "redis-cache",
+    "type": "lxc",
+    "node": "pve-02",
+    "status": "running",
+    "tags": [
+      "database"
+    ],
+    "os": "Alpine 3.20",
+    "ip": "10.10.0.55",
+    "cpu": {
+      "usage": 0.07669479236123153,
+      "cores": 2
+    },
+    "memory": {
+      "used": 1355843785.2939003,
+      "total": 2147483648
+    },
+    "disk": {
+      "used": 3105396389.6000004,
+      "total": 8589934592
+    },
+    "netIn": 11938859.983030379,
+    "netOut": 4545555.871998025,
+    "uptime": 3493766
+  },
+  {
+    "vmid": 206,
+    "name": "minio",
+    "type": "lxc",
+    "node": "pve-01",
+    "status": "running",
+    "tags": [
+      "storage"
+    ],
+    "os": "Debian 12",
+    "ip": "10.10.0.56",
+    "cpu": {
+      "usage": 0.08116736566880718,
+      "cores": 2
+    },
+    "memory": {
+      "used": 2092699128.6911998,
+      "total": 4294967296
+    },
+    "disk": {
+      "used": 332859965440,
+      "total": 536870912000
+    },
+    "netIn": 10562119.082176363,
+    "netOut": 6251168.958200675,
+    "uptime": 218607
+  },
+  {
+    "vmid": 207,
+    "name": "vaultwarden",
+    "type": "lxc",
+    "node": "pve-03",
+    "status": "running",
+    "tags": [
+      "security"
+    ],
+    "os": "Debian 12",
+    "ip": "10.10.0.57",
+    "cpu": {
+      "usage": 0.024492315521929413,
+      "cores": 1
+    },
+    "memory": {
+      "used": 157203686.69829997,
+      "total": 536870912
+    },
+    "disk": {
+      "used": 2348050736.4,
+      "total": 4294967296
+    },
+    "netIn": 470051.996974628,
+    "netOut": 549221.4410544753,
+    "uptime": 3272310
+  },
+  {
+    "vmid": 208,
+    "name": "jellyfin",
+    "type": "lxc",
+    "node": "pve-02",
+    "status": "stopped",
+    "tags": [
+      "media"
+    ],
+    "os": "Ubuntu 24.04 LTS",
+    "ip": "10.10.0.58",
+    "cpu": {
+      "usage": 0,
+      "cores": 4
+    },
+    "memory": {
+      "used": 0,
+      "total": 4294967296
+    },
+    "disk": {
+      "used": 8074538516.48,
+      "total": 17179869184
+    },
+    "netIn": 0,
+    "netOut": 0,
+    "uptime": 0
+  },
+  {
+    "vmid": 209,
+    "name": "wireguard",
+    "type": "lxc",
+    "node": "pve-01",
+    "status": "running",
+    "tags": [
+      "network",
+      "vpn"
+    ],
+    "os": "Alpine 3.20",
+    "ip": "10.10.0.59",
+    "cpu": {
+      "usage": 0.022479498281609268,
+      "cores": 1
+    },
+    "memory": {
+      "used": 59611788.724675,
+      "total": 268435456
+    },
+    "disk": {
+      "used": 908670461,
+      "total": 2147483648
+    },
+    "netIn": 3101762.1969054574,
+    "netOut": 1937334.2302433883,
+    "uptime": 2650075
+  },
+  {
+    "vmid": 210,
+    "name": "docs-wiki",
+    "type": "lxc",
+    "node": "pve-03",
+    "status": "stopped",
+    "tags": [
+      "devtools"
+    ],
+    "os": "Debian 12",
+    "ip": "10.10.0.60",
+    "cpu": {
+      "usage": 0,
+      "cores": 1
+    },
+    "memory": {
+      "used": 0,
+      "total": 1073741824
+    },
+    "disk": {
+      "used": 3092376453.12,
+      "total": 8589934592
+    },
+    "netIn": 0,
+    "netOut": 0,
+    "uptime": 0
+  },
+  {
+    "vmid": 211,
+    "name": "ci-cache",
+    "type": "lxc",
+    "node": "pve-04",
+    "status": "unknown",
+    "tags": [
+      "devtools"
+    ],
+    "os": "Debian 12",
+    "ip": "10.10.0.61",
+    "cpu": {
+      "usage": 0,
+      "cores": 2
+    },
+    "memory": {
+      "used": 0,
+      "total": 2147483648
+    },
+    "disk": {
+      "used": 12240656793.599998,
+      "total": 21474836480
+    },
+    "netIn": 0,
+    "netOut": 0,
+    "uptime": 0
+  },
+  {
+    "vmid": 212,
+    "name": "home-assistant",
+    "type": "lxc",
+    "node": "pve-01",
+    "status": "running",
+    "tags": [
+      "iot"
+    ],
+    "os": "Debian 12",
+    "ip": "10.10.0.62",
+    "cpu": {
+      "usage": 0.05526923456345685,
+      "cores": 2
+    },
+    "memory": {
+      "used": 960300461.3620001,
+      "total": 2147483648
+    },
+    "disk": {
+      "used": 4251812171.2000003,
+      "total": 17179869184
+    },
+    "netIn": 628492.2685399421,
+    "netOut": 372994.84634006384,
+    "uptime": 830083
+  }
+]

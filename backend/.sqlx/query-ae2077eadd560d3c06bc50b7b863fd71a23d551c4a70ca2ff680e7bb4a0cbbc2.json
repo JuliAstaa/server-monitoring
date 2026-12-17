@@ -1,0 +1,17 @@
+{
+  "db_name": "PostgreSQL",
+  "query": "INSERT INTO summary_samples (hour, vms, lxc, running) VALUES ($1, $2, $3, $4)\n             ON CONFLICT (hour) DO NOTHING",
+  "describe": {
+    "columns": [],
+    "parameters": {
+      "Left": [
+        "Timestamptz",
+        "Int4",
+        "Int4",
+        "Int4"
+      ]
+    },
+    "nullable": []
+  },
+  "hash": "ae2077eadd560d3c06bc50b7b863fd71a23d551c4a70ca2ff680e7bb4a0cbbc2"
+}

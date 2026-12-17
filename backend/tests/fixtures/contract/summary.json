@@ -1,0 +1,71 @@
+{
+  "clusterName": "calm-lab",
+  "nodes": {
+    "total": 4,
+    "online": 3
+  },
+  "vms": {
+    "total": 15,
+    "running": 11
+  },
+  "lxc": {
+    "total": 13,
+    "running": 10
+  },
+  "running": 21,
+  "stopped": 5,
+  "health": {
+    "level": "critical",
+    "issues": [
+      {
+        "id": "mem-pve-02",
+        "level": "warning",
+        "title": "High memory pressure",
+        "resource": "pve-02",
+        "href": "/nodes/pve-02"
+      },
+      {
+        "id": "node-pve-04",
+        "level": "critical",
+        "title": "Node offline",
+        "resource": "pve-04",
+        "href": "/nodes/pve-04"
+      },
+      {
+        "id": "st-pve-02/local-zfs",
+        "level": "critical",
+        "title": "Storage almost full",
+        "resource": "pve-02/local-zfs",
+        "href": "/storage"
+      },
+      {
+        "id": "st-pve-03/local-lvm",
+        "level": "warning",
+        "title": "Storage above threshold",
+        "resource": "pve-03/local-lvm",
+        "href": "/storage"
+      }
+    ]
+  },
+  "cpu": {
+    "usage": 0.3894712097511058,
+    "cores": 72
+  },
+  "memory": {
+    "used": 215239081512.9,
+    "total": 309237645312
+  },
+  "storage": {
+    "used": 15403986106449.92,
+    "total": 23468989795532.8
+  },
+  "network": {
+    "in": 65841660.12300325,
+    "out": 42703777.304270014
+  },
+  "trends": {
+    "running": 2,
+    "vms": 1,
+    "lxc": 0
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "general": {
+    "displayName": "Calm Lab",
+    "landingPage": "overview",
+    "refreshIntervalSec": 15,
+    "timezone": "Asia/Makassar",
+    "dateFormat": "relative"
+  },
+  "connection": {
+    "apiUrl": "https://10.10.0.11:8006/api2/json",
+    "tokenId": "calm@pve!dashboard",
+    "hasTokenSecret": true,
+    "verifyTls": true,
+    "timeoutSec": 10
+  },
+  "monitoring": {
+    "prometheusUrl": "http://10.10.0.40:9090",
+    "scrapeIntervalSec": 15,
+    "nodeExporterPort": 9100,
+    "retentionDays": 30,
+    "cpuWarnPct": 85,
+    "memoryWarnPct": 85,
+    "storageWarnPct": 85,
+    "storageCriticalPct": 95
+  },
+  "notifications": {
+    "email": true,
+    "webhook": false,
+    "webhookUrl": "",
+    "events": {
+      "nodeOffline": true,
+      "storageWarning": true,
+      "operationFailed": true,
+      "connectionLost": true,
+      "instanceStateChange": false
+    }
+  }
+}

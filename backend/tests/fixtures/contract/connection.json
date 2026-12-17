@@ -1,0 +1,7 @@
+{
+  "endpoint": "https://10.10.0.11:8006/api2/json",
+  "clusterName": "calm-lab",
+  "lastCheckedAt": "2026-12-13T13:23:08.707Z",
+  "status": "healthy",
+  "latencyMs": 19
+}

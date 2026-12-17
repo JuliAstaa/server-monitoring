@@ -1,0 +1,6 @@
+# Queries are checked at compile time against the committed `.sqlx/` cache, so a build
+# never connects to whatever DATABASE_URL happens to be in .env. Regenerate the cache with
+# `cargo sqlx prepare -- --all-targets` against a migrated *disposable* database
+# (DATABASE_URL=… SQLX_OFFLINE=false), see README.
+[env]
+SQLX_OFFLINE = "true"

@@ -1,0 +1,6 @@
+{
+  "ok": true,
+  "latencyMs": 24,
+  "version": "8.3.2",
+  "message": "Connected to Proxmox VE 8.3.2 (calm-lab, 3 of 4 nodes online)."
+}

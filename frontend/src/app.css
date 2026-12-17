@@ -1,0 +1,210 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "@fontsource-variable/inter";
+
+/* Dark mode follows the `.dark` class mode-watcher sets on <html>. */
+@custom-variant dark (&:is(.dark *));
+
+/*
+ * State variants used by the shadcn-svelte registry components. bits-ui exposes most states
+ * as data-state="…" (and data-orientation), so map the short names onto both forms.
+ */
+@custom-variant data-open (&:where([data-state="open"], [data-open]:not([data-open="false"])));
+@custom-variant data-closed (&:where([data-state="closed"], [data-closed]:not([data-closed="false"])));
+@custom-variant data-checked (&:where([data-state="checked"], [data-checked]:not([data-checked="false"])));
+@custom-variant data-unchecked (&:where([data-state="unchecked"], [data-unchecked]:not([data-unchecked="false"])));
+@custom-variant data-active (&:where([data-state="active"], [data-active]:not([data-active="false"])));
+@custom-variant data-selected (&:where([data-selected]:not([data-selected="false"])));
+@custom-variant data-disabled (&:where([data-disabled]:not([data-disabled="false"])));
+@custom-variant data-horizontal (&:where([data-orientation="horizontal"]));
+@custom-variant data-vertical (&:where([data-orientation="vertical"]));
+
+/*
+ * Calm Infrastructure design tokens (CLAUDE.md section 5), mapped onto
+ * shadcn-svelte variable names so there is one system, not two.
+ *
+ * Naming note: shadcn uses `--muted` as a subtle FILL and `--muted-foreground`
+ * as secondary TEXT. The spec's "muted" text token (#8B95A5) therefore lives in
+ * `--muted-foreground`; use `text-muted-foreground` for secondary text and
+ * `bg-muted` / `bg-surface-muted` for subtle fills.
+ */
+:root {
+	--radius: 0.625rem;
+
+	/* Calm tokens */
+	--background: #f5f6f8;
+	--surface: #ffffff;
+	--surface-muted: #f8f9fb;
+	--primary: #6477e8;
+	--primary-hover: #5567d9;
+	--primary-foreground: #ffffff;
+	--success: #22a06b;
+	--warning: #e6a23c;
+	--danger: #e15b64;
+	--info: #6477e8;
+	--unknown: #a3abb8;
+	--foreground: #202633;
+	--border: #e8ebf0;
+	--ring: #6477e8;
+	--chart-1: #6477e8;
+	--chart-2: #1f97a8;
+	--chart-grid: #eef0f4;
+	--shadow-color: 16 24 40;
+
+	/* shadcn-svelte names, derived from the Calm tokens */
+	--card: var(--surface);
+	--card-foreground: var(--foreground);
+	--popover: var(--surface);
+	--popover-foreground: var(--foreground);
+	--secondary: var(--surface-muted);
+	--secondary-foreground: var(--foreground);
+	--muted: var(--surface-muted);
+	--muted-foreground: #8b95a5;
+	--accent: var(--surface-muted);
+	--accent-foreground: var(--foreground);
+	--destructive: var(--danger);
+	--input: var(--border);
+	--chart-3: var(--success);
+	--chart-4: var(--warning);
+	--chart-5: var(--danger);
+	--sidebar: var(--surface);
+	--sidebar-foreground: var(--foreground);
+	--sidebar-primary: var(--primary);
+	--sidebar-primary-foreground: var(--primary-foreground);
+	--sidebar-accent: var(--surface-muted);
+	--sidebar-accent-foreground: var(--foreground);
+	--sidebar-border: var(--border);
+	--sidebar-ring: var(--ring);
+}
+
+.dark {
+	--background: #0f1115;
+	--surface: #161920;
+	--surface-muted: #1b1f27;
+	--primary: #7385ee;
+	--primary-hover: #8696f1;
+	--primary-foreground: #0f1115;
+	--success: #34b27c;
+	--warning: #e8ab4c;
+	--danger: #e8707a;
+	--info: #7385ee;
+	--unknown: #6b7383;
+	--foreground: #e6e9ef;
+	--border: #252a33;
+	--ring: #7385ee;
+	--chart-1: #7385ee;
+	--chart-2: #22afc0;
+	--chart-grid: #222731;
+	--shadow-color: 0 0 0;
+	--muted-foreground: #8b95a5;
+	color-scheme: dark;
+}
+
+@theme inline {
+	--font-sans: "Inter Variable", "Inter", "Geist", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+
+	/* Calm utilities: bg-surface, text-success, bg-chart-grid ... */
+	--color-background: var(--background);
+	--color-foreground: var(--foreground);
+	--color-surface: var(--surface);
+	--color-surface-muted: var(--surface-muted);
+	--color-primary: var(--primary);
+	--color-primary-hover: var(--primary-hover);
+	--color-primary-foreground: var(--primary-foreground);
+	--color-success: var(--success);
+	--color-warning: var(--warning);
+	--color-danger: var(--danger);
+	--color-info: var(--info);
+	--color-unknown: var(--unknown);
+	--color-border: var(--border);
+	--color-ring: var(--ring);
+	--color-chart-1: var(--chart-1);
+	--color-chart-2: var(--chart-2);
+	--color-chart-3: var(--chart-3);
+	--color-chart-4: var(--chart-4);
+	--color-chart-5: var(--chart-5);
+	--color-chart-grid: var(--chart-grid);
+
+	/* shadcn-svelte utilities */
+	--color-card: var(--card);
+	--color-card-foreground: var(--card-foreground);
+	--color-popover: var(--popover);
+	--color-popover-foreground: var(--popover-foreground);
+	--color-secondary: var(--secondary);
+	--color-secondary-foreground: var(--secondary-foreground);
+	--color-muted: var(--muted);
+	--color-muted-foreground: var(--muted-foreground);
+	--color-accent: var(--accent);
+	--color-accent-foreground: var(--accent-foreground);
+	--color-destructive: var(--destructive);
+	--color-input: var(--input);
+	--color-sidebar: var(--sidebar);
+	--color-sidebar-foreground: var(--sidebar-foreground);
+	--color-sidebar-primary: var(--sidebar-primary);
+	--color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+	--color-sidebar-accent: var(--sidebar-accent);
+	--color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+	--color-sidebar-border: var(--sidebar-border);
+	--color-sidebar-ring: var(--sidebar-ring);
+
+	/* Radii: card 14px, button 9px, input 8px */
+	--radius-sm: calc(var(--radius) - 4px);
+	--radius-md: calc(var(--radius) - 2px);
+	--radius-lg: var(--radius);
+	--radius-xl: calc(var(--radius) + 4px);
+	--radius-card: 14px;
+	--radius-btn: 9px;
+	--radius-input: 8px;
+
+	--shadow-soft: 0 1px 2px rgb(var(--shadow-color) / 0.04), 0 1px 3px rgb(var(--shadow-color) / 0.03);
+	--shadow-pop: 0 8px 24px -6px rgb(var(--shadow-color) / 0.12), 0 2px 6px rgb(var(--shadow-color) / 0.05);
+
+	/* Type scale */
+	--text-page: 1.625rem;
+	--text-page--line-height: 2rem;
+	--text-section: 1rem;
+	--text-section--line-height: 1.5rem;
+	--text-metric: 1.75rem;
+	--text-metric--line-height: 2.125rem;
+
+	--animate-shimmer: shimmer 1.4s ease-in-out infinite;
+	--animate-fade-in: fade-in 160ms ease-out;
+}
+
+@keyframes shimmer {
+	0% { opacity: 1; }
+	50% { opacity: 0.55; }
+	100% { opacity: 1; }
+}
+@keyframes fade-in {
+	from { opacity: 0; transform: translateY(2px); }
+	to { opacity: 1; transform: none; }
+}
+
+@layer base {
+	* {
+		border-color: var(--border);
+		outline-color: color-mix(in srgb, var(--ring) 50%, transparent);
+	}
+	html, body { height: 100%; }
+	body {
+		background: var(--background);
+		color: var(--foreground);
+		font-family: var(--font-sans);
+		font-size: 14px;
+		line-height: 1.5;
+		-webkit-font-smoothing: antialiased;
+		font-feature-settings: "cv11", "ss01";
+	}
+	:focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; }
+	::selection { background: color-mix(in srgb, var(--primary) 22%, transparent); }
+}
+
+@layer utilities {
+	.tabular { font-variant-numeric: tabular-nums; }
+	.scrollbar-thin { scrollbar-width: thin; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+	*, *::before, *::after { animation: none !important; transition: none !important; }
+}

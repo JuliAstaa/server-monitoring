@@ -1,0 +1,61 @@
+{
+  "vmid": 200,
+  "name": "nginx-proxy",
+  "type": "lxc",
+  "node": "pve-01",
+  "status": "running",
+  "tags": [
+    "network"
+  ],
+  "os": "Debian 12",
+  "ip": "10.10.0.50",
+  "hasMetrics": true,
+  "createdAt": "2026-03-31T13:23:03.826Z",
+  "config": {
+    "cores": 2,
+    "sockets": 1,
+    "memoryMb": 1024,
+    "swapMb": 512,
+    "arch": "amd64",
+    "unprivileged": true,
+    "features": [
+      "nesting"
+    ],
+    "osType": "debian",
+    "onBoot": true,
+    "protection": false
+  },
+  "networks": [
+    {
+      "id": "net0",
+      "model": "veth",
+      "bridge": "vmbr0",
+      "mac": "BC:24:11:CA:55:F0",
+      "ip": "10.10.0.50/24",
+      "firewall": true
+    }
+  ],
+  "disks": [
+    {
+      "id": "rootfs",
+      "storage": "local-lvm",
+      "size": 8589934592,
+      "mountPoint": "/"
+    }
+  ],
+  "cpu": {
+    "usage": 0.04914179295999929,
+    "cores": 2
+  },
+  "memory": {
+    "used": 364212707.7633,
+    "total": 1073741824
+  },
+  "disk": {
+    "used": 3051567840,
+    "total": 8589934592
+  },
+  "netIn": 2075552.1160234322,
+  "netOut": 2977889.508401658,
+  "uptime": 1415582
+}

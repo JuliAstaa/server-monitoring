@@ -1,0 +1,19 @@
+# The image on a server. PostgreSQL is external (DATABASE_URL in calm.env).
+#   docker compose -f deploy/docker-compose.yml up -d --build
+services:
+  calm:
+    build:
+      context: ..
+    image: calm-infrastructure
+    env_file: /etc/calm/calm.env
+    environment:
+      BIND_ADDR: 0.0.0.0:8080
+    ports:
+      - "127.0.0.1:8080:8080"   # behind Caddy/nginx; use "8080:8080" to expose directly
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    restart: unless-stopped
+    # Only needed when PROXMOX_CA_CERT points at a file:
+    # volumes:
+    #   - /etc/calm/pve-root-ca.pem:/etc/calm/pve-root-ca.pem:ro

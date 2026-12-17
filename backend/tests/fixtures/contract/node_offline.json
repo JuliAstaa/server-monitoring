@@ -1,0 +1,34 @@
+{
+  "name": "pve-04",
+  "status": "offline",
+  "ip": "10.10.0.14",
+  "cpu": {
+    "usage": 0,
+    "cores": 16
+  },
+  "cpuModel": "Intel Core i7-12700",
+  "memory": {
+    "used": 0,
+    "total": 68719476736
+  },
+  "swap": {
+    "used": 0,
+    "total": 8589934592
+  },
+  "rootfs": {
+    "used": 12884901888,
+    "total": 100931731456
+  },
+  "loadAvg": [
+    0,
+    0,
+    0
+  ],
+  "pveVersion": "8.2.7",
+  "kernel": "6.8.8-4-pve",
+  "uptime": 0,
+  "totalVms": 1,
+  "runningVms": 0,
+  "totalLxc": 1,
+  "runningLxc": 0
+}

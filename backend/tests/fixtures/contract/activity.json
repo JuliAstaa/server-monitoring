@@ -1,0 +1,222 @@
+[
+  {
+    "id": "evt-live-UPID:pve-01:1A26F923B34:qmreboot:101:wira@pve:",
+    "timestamp": "2026-12-13T13:23:08.585Z",
+    "user": "wira@pve",
+    "resourceType": "vm",
+    "resourceId": "101",
+    "resourceName": "k8s-cp-01",
+    "action": "reboot",
+    "result": "success",
+    "message": "VM 101 reboot completed (mock)"
+  },
+  {
+    "user": "wira@pve",
+    "resourceType": "vm",
+    "resourceId": "110",
+    "resourceName": "ubuntu-dev",
+    "action": "start",
+    "result": "success",
+    "message": "VM 110 started on pve-01",
+    "id": "evt-1",
+    "timestamp": "2026-12-13T13:19:03.826Z"
+  },
+  {
+    "user": "ops-bot@pve",
+    "resourceType": "lxc",
+    "resourceId": "208",
+    "resourceName": "jellyfin",
+    "action": "shutdown",
+    "result": "success",
+    "message": "Container 208 shut down gracefully",
+    "id": "evt-2",
+    "timestamp": "2026-12-13T13:06:03.826Z"
+  },
+  {
+    "user": "system",
+    "resourceType": "storage",
+    "resourceId": "pve-02/local-zfs",
+    "resourceName": "local-zfs",
+    "action": "storage_warning",
+    "result": "warning",
+    "message": "local-zfs on pve-02 is 95% full",
+    "id": "evt-3",
+    "timestamp": "2026-12-13T12:45:03.826Z"
+  },
+  {
+    "user": "wira@pve",
+    "resourceType": "vm",
+    "resourceId": "111",
+    "resourceName": "mail-gateway",
+    "action": "reboot",
+    "result": "failed",
+    "message": "TASK ERROR: VM 111 qmp command 'guest-shutdown' failed - got timeout",
+    "id": "evt-4",
+    "timestamp": "2026-12-13T12:31:03.826Z"
+  },
+  {
+    "user": "system",
+    "resourceType": "node",
+    "resourceId": "pve-04",
+    "resourceName": "pve-04",
+    "action": "node_offline",
+    "result": "failed",
+    "message": "Node pve-04 stopped responding (corosync link down)",
+    "id": "evt-5",
+    "timestamp": "2026-12-13T12:09:03.826Z"
+  },
+  {
+    "user": "system",
+    "resourceType": "connection",
+    "resourceId": "pve-04",
+    "resourceName": "pve-04 API",
+    "action": "connection_lost",
+    "result": "failed",
+    "message": "Lost connection to pve-04:8006",
+    "id": "evt-6",
+    "timestamp": "2026-12-13T12:07:03.826Z"
+  },
+  {
+    "user": "dewi@pve",
+    "resourceType": "lxc",
+    "resourceId": "203",
+    "resourceName": "prometheus",
+    "action": "reboot",
+    "result": "success",
+    "message": "Container 203 rebooted",
+    "id": "evt-7",
+    "timestamp": "2026-12-13T11:13:03.826Z"
+  },
+  {
+    "user": "system",
+    "resourceType": "storage",
+    "resourceId": "pve-03/local-lvm",
+    "resourceName": "local-lvm",
+    "action": "storage_warning",
+    "result": "warning",
+    "message": "local-lvm on pve-03 is 87% full",
+    "id": "evt-8",
+    "timestamp": "2026-12-13T10:13:03.826Z"
+  },
+  {
+    "user": "root@pam",
+    "resourceType": "system",
+    "resourceId": "settings",
+    "resourceName": "Monitoring",
+    "action": "config_update",
+    "result": "info",
+    "message": "Scrape interval changed to 15s",
+    "id": "evt-9",
+    "timestamp": "2026-12-13T09:03:03.826Z"
+  },
+  {
+    "user": "wira@pve",
+    "resourceType": "vm",
+    "resourceId": "106",
+    "resourceName": "postgres-replica",
+    "action": "start",
+    "result": "success",
+    "message": "VM 106 started",
+    "id": "evt-10",
+    "timestamp": "2026-12-13T07:15:03.826Z"
+  },
+  {
+    "user": "dewi@pve",
+    "resourceType": "vm",
+    "resourceId": "100",
+    "resourceName": "opnsense-fw",
+    "action": "reboot",
+    "result": "success",
+    "message": "VM 100 rebooted",
+    "id": "evt-11",
+    "timestamp": "2026-12-13T04:23:03.826Z"
+  },
+  {
+    "user": "root@pam",
+    "resourceType": "lxc",
+    "resourceId": "204",
+    "resourceName": "uptime-kuma",
+    "action": "start",
+    "result": "success",
+    "message": "Container 204 started",
+    "id": "evt-12",
+    "timestamp": "2026-12-13T01:30:03.826Z"
+  },
+  {
+    "user": "ops-bot@pve",
+    "resourceType": "vm",
+    "resourceId": "107",
+    "resourceName": "gitlab",
+    "action": "stop",
+    "result": "success",
+    "message": "VM 107 stopped",
+    "id": "evt-13",
+    "timestamp": "2026-12-13T00:41:03.826Z"
+  },
+  {
+    "user": "wira@pve",
+    "resourceType": "lxc",
+    "resourceId": "209",
+    "resourceName": "wireguard",
+    "action": "start",
+    "result": "success",
+    "message": "Container 209 started",
+    "id": "evt-14",
+    "timestamp": "2026-12-12T23:12:03.826Z"
+  },
+  {
+    "user": "ops-bot@pve",
+    "resourceType": "vm",
+    "resourceId": "112",
+    "resourceName": "backup-proxy",
+    "action": "start",
+    "result": "success",
+    "message": "VM 112 started",
+    "id": "evt-15",
+    "timestamp": "2026-12-12T20:54:03.826Z"
+  },
+  {
+    "user": "wira@pve",
+    "resourceType": "lxc",
+    "resourceId": "212",
+    "resourceName": "home-assistant",
+    "action": "stop",
+    "result": "success",
+    "message": "Container 212 stopped",
+    "id": "evt-16",
+    "timestamp": "2026-12-12T19:09:03.826Z"
+  },
+  {
+    "user": "dewi@pve",
+    "resourceType": "vm",
+    "resourceId": "108",
+    "resourceName": "win-ad-01",
+    "action": "start",
+    "result": "failed",
+    "message": "TASK ERROR: VM 108 start failed - lock timeout",
+    "id": "evt-17",
+    "timestamp": "2026-12-12T17:33:03.826Z"
+  },
+  {
+    "user": "ops-bot@pve",
+    "resourceType": "lxc",
+    "resourceId": "204",
+    "resourceName": "uptime-kuma",
+    "action": "start",
+    "result": "success",
+    "message": "Container 204 started",
+    "id": "evt-18",
+    "timestamp": "2026-12-12T13:14:03.826Z"
+  },
+  {
+    "user": "ops-bot@pve",
+    "resourceType": "vm",
+    "resourceId": "108",
+    "resourceName": "win-ad-01",
+    "action": "start",
+    "result": "success",
+    "message": "VM 108 started",
+    "id": "evt-19",
+    "timestamp": "2026-12-12T09:27:03.826Z"
+  }
+]

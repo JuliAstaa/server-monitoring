@@ -1,0 +1,11 @@
+{"data":{
+ "hostname":"minio","arch":"amd64","cores":2,"memory":4096,"swap":512,"ostype":"debian",
+ "unprivileged":1,"features":"nesting=1,keyctl=1","onboot":1,
+ "rootfs":"local-zfs:subvol-206-disk-0,size=32G",
+ "mp0":"ceph-rbd:vm-206-disk-1,mp=/data,backup=1,size=468G",
+ "mp1":"/mnt/host-share,mp=/share",
+ "net0":"name=eth0,bridge=vmbr0,firewall=1,gw=10.10.0.1,hwaddr=BC:24:11:6B:20:06,ip=10.10.0.56/24,type=veth",
+ "net1":"name=eth1,bridge=vmbr1,hwaddr=BC:24:11:6B:20:07,ip=dhcp,tag=20,type=veth",
+ "tags":"storage",
+ "digest":"0000000000000000000000000000000000000000"
+}}

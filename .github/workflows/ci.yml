@@ -1,0 +1,57 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:18
+        env:
+          POSTGRES_USER: calm
+          POSTGRES_PASSWORD: calm
+          POSTGRES_DB: calm_test
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U calm" --health-interval 5s --health-timeout 5s --health-retries 10
+    defaults:
+      run:
+        working-directory: backend
+    env:
+      # Each database test creates and drops its own database next to this one.
+      TEST_DATABASE_URL: postgres://calm:calm@localhost:5432/calm_test
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: rustfmt, clippy
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: backend
+      - run: cargo fmt --check
+      - run: cargo clippy --all-targets -- -D warnings
+      - run: cargo test
+      - name: sqlx offline cache is current
+        run: |
+          cargo install sqlx-cli@0.9.1 --locked --no-default-features --features postgres,rustls
+          DATABASE_URL=$TEST_DATABASE_URL sqlx migrate run
+          DATABASE_URL=$TEST_DATABASE_URL SQLX_OFFLINE=false cargo sqlx prepare --check -- --all-targets
+
+  frontend:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - run: npm ci
+      - run: npm run check
+      - run: VITE_API_MODE=http VITE_API_BASE_URL=/api/v1 npm run build

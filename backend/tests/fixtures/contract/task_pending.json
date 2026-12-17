@@ -1,0 +1,12 @@
+{
+  "id": "UPID:pve-01:1A26F923B34:qmreboot:101:wira@pve:",
+  "action": "reboot",
+  "target": {
+    "type": "qemu",
+    "vmid": 101,
+    "node": "pve-01",
+    "name": "k8s-cp-01"
+  },
+  "status": "pending",
+  "startedAt": "2026-12-13T13:23:04.116Z"
+}

@@ -1,0 +1,14 @@
+{"data":{
+ "cpu":0.0381,"wait":0.0012,"idle":0,
+ "cpuinfo":{"model":"AMD EPYC 7313P 16-Core Processor","cpus":32,"cores":16,"sockets":1,"mhz":"3000.000","hvm":"1","flags":"fpu vme"},
+ "memory":{"used":84825604096,"total":137438953472,"free":52613349376},
+ "swap":{"used":429496729,"total":8589934592,"free":8160437863},
+ "rootfs":{"used":19327352832,"total":100931731456,"avail":76459163648,"free":81604378624},
+ "loadavg":["4.12","3.87","3.60"],
+ "uptime":3564000,
+ "pveversion":"pve-manager/8.3.2/3e76eec21c4a14a7",
+ "kversion":"Linux 6.8.12-5-pve #1 SMP PREEMPT_DYNAMIC PMX 6.8.12-5 (2024-12-03T10:26Z)",
+ "current-kernel":{"machine":"x86_64","release":"6.8.12-5-pve","sysname":"Linux","version":"#1 SMP PREEMPT_DYNAMIC PMX 6.8.12-5 (2024-12-03T10:26Z)"},
+ "boot-info":{"mode":"efi","secureboot":0},
+ "ksm":{"shared":0}
+}}
